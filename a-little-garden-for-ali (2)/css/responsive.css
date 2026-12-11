@@ -1,0 +1,4 @@
+@media(min-width:700px){.bouquet{width:min(42vw,430px,calc(76svh*.7))}.scene{min-height:520px}}
+@media(max-height:560px){.bouquet{top:51%}.floor-glow{bottom:2%}.moon{top:8%}}
+@media(max-width:520px){.moon{right:8%;top:8%}.shoot{width:90px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}}
